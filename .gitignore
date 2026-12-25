@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Trained models: create them with  python -m used_car_prices.train
+models/
+
+# Secrets and editor files
+.env
+.streamlit/secrets.toml
+.vscode/
+.idea/
+.DS_Store

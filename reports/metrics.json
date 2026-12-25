@@ -1,0 +1,127 @@
+{
+  "rows": {
+    "clean": 6450,
+    "train": 4837,
+    "test": 1613
+  },
+  "band_limits": [
+    300000.0,
+    550000.0
+  ],
+  "chosen": {
+    "band": "SVM (tuned)",
+    "price": "Linear regression (log price)"
+  },
+  "band_models": {
+    "Baseline (most common band)": {
+      "cv_accuracy": 0.344014887998154,
+      "cv_std": 0.00037764820983096474,
+      "train_accuracy": 0.34401488525945834,
+      "test_accuracy": 0.3775573465592065,
+      "test_f1_macro": 0.18271827182718273
+    },
+    "Decision tree": {
+      "cv_accuracy": 0.5510642525660858,
+      "cv_std": 0.007718044903573295,
+      "train_accuracy": 0.8007029150299773,
+      "test_accuracy": 0.5728456292622442,
+      "test_f1_macro": 0.5607651303749867
+    },
+    "KNN (k=5)": {
+      "cv_accuracy": 0.5765996906168007,
+      "cv_std": 0.007920913626641228,
+      "train_accuracy": 0.6708703741988836,
+      "test_accuracy": 0.5889646621202728,
+      "test_f1_macro": 0.5798571096268498
+    },
+    "SVM (default)": {
+      "cv_accuracy": 0.6133989846761306,
+      "cv_std": 0.013334895024332605,
+      "train_accuracy": 0.6379987595617118,
+      "test_accuracy": 0.6323620582765034,
+      "test_f1_macro": 0.6243173800432142
+    },
+    "SVM (tuned)": {
+      "cv_accuracy": 0.6214633526199288,
+      "cv_std": 0.014377443006417244,
+      "train_accuracy": 0.6326235269795327,
+      "test_accuracy": 0.6298822070675759,
+      "test_f1_macro": 0.6240609004282389
+    }
+  },
+  "price_models": {
+    "Baseline (median price)": {
+      "cv_mae": 282465.3372307854,
+      "cv_std": 6847.871618654167,
+      "test_mae": 290067.7600743955,
+      "test_rmse": 523144.9186496704,
+      "test_r2": -0.0338857306503304,
+      "negative_predictions": 0
+    },
+    "Linear regression": {
+      "cv_mae": 205030.31458965607,
+      "cv_std": 4261.448311342167,
+      "test_mae": 202451.8071562115,
+      "test_rmse": 333460.5544013125,
+      "test_r2": 0.5799340743290315,
+      "negative_predictions": 15
+    },
+    "Linear regression (log price)": {
+      "cv_mae": 197111.28898490747,
+      "cv_std": 6674.266757931429,
+      "test_mae": 195101.86538449838,
+      "test_rmse": 317945.9250084773,
+      "test_r2": 0.6181128501230786,
+      "negative_predictions": 0
+    }
+  },
+  "typical_price_error": 0.33668771000886283,
+  "errors": {
+    "confusion_matrix": [
+      [
+        431,
+        137,
+        41
+      ],
+      [
+        125,
+        242,
+        120
+      ],
+      [
+        32,
+        142,
+        343
+      ]
+    ],
+    "recall": {
+      "Budget": 0.7077175697865353,
+      "Mid-range": 0.49691991786447637,
+      "Premium": 0.6634429400386848
+    },
+    "wrong": 597,
+    "wrong_by_two_bands": 73,
+    "accuracy_by_owner": {
+      "First Owner": {
+        "accuracy": 0.5948979591836735,
+        "cars": 980
+      },
+      "Fourth & Above Owner": {
+        "accuracy": 0.7,
+        "cars": 50
+      },
+      "Second Owner": {
+        "accuracy": 0.6698113207547169,
+        "cars": 424
+      },
+      "Test Drive Car": {
+        "accuracy": 0.75,
+        "cars": 4
+      },
+      "Third Owner": {
+        "accuracy": 0.7161290322580646,
+        "cars": 155
+      }
+    }
+  }
+}
